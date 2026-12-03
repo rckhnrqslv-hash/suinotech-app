@@ -1,0 +1,35 @@
+# Dependências e Expo
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Arquivos nativos e builds
+ios/
+android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Segurança: Bancos de dados locais, Áudios de teste e Variáveis de Ambiente
+*.db
+*.db-wal
+*.db-shm
+*.m4a
+*.mp3
+*.wav
+.env
+.env*.local
+
+# Sistema e Logs
+.DS_Store
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.tsbuildinfo
+
+# Scripts temporários locais
+ui_playstore.py
